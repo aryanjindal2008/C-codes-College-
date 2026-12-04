@@ -1,4 +1,20 @@
 #include <stdio.h>
+struct item{
+    int id;
+    float price;
+
+
+};
 int main(){
+    struct item it;
+    struct item *p=&it;
+    printf("Enter id and price:");
+    scanf("%d %f",&p->id,&p->price);
+    p->price+=10;
+    printf("ID: %d | Price: %.2f\n", it.id, it.price);
+    printf("ID: %d | Price: %.2f\n", p->id, p->price);
+
+    return 0;
+
     
 }
