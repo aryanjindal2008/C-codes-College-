@@ -11,4 +11,4 @@ int main(){
     printf("Compound interest: %.2lf\n",ci);
     return 0;
     
-} 
+} //end
