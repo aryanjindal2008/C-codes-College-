@@ -30,4 +30,4 @@ int main()
         printf("Not an Armstrong number\n");
 
     return 0;
-}
+}//end
